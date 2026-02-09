@@ -1,0 +1,99 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+h1{
+    background-color: rgb(26, 11, 230);
+    text-align: center;
+    text-shadow: 3px 3px 3px black;
+    color: rgba(19, 250, 11, 0.952);
+    padding: 5px;
+}
+.dis{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(to right, rgb(33, 165, 209), rgb(63, 228, 63));
+}
+.box{
+    border: 2px solid rgb(44, 42, 42);
+    display: inline-block;
+    background-color: rgb(211, 61, 191);
+    margin: 100px;
+    padding: 100px;
+}
+.display{
+    padding: 25px;
+    margin-left: 50px;
+}
+#count{
+    background: linear-gradient(to right, rgb(33, 165, 209), rgb(63, 228, 63));
+    font-size: 20px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    color: black;
+    width: 100px;
+    border: solid;
+    border-width: 3px;
+    border-color: black;
+}
+.btn{
+    display: inline-block;
+    padding: 25px;
+    align-items: center;
+
+}
+.addbtn{
+    background-color: aqua;
+    margin-left: 10px;
+    font-size: 20px;
+    padding: 10px;
+    font-weight: bold;
+    align-items: center;
+    color: black;
+    border: solid;
+    border-width: 3px;
+    border-color: black;
+}
+.addbtn:hover{
+    background-color: green;
+    color: white;
+    cursor: pointer;
+}
+.resetbtn{
+    background-color: aqua;
+    margin-left: 10px;
+    font-size: 20px;
+    padding: 10px;
+    font-weight: bold;
+    align-items: center;
+    color: black;
+    border: solid;
+    border-width: 3px;
+    border-color: black;
+}
+.resetbtn:hover{
+    background-color: maroon;
+    color: white;
+    cursor: pointer;
+    text-shadow: 1px 1px 1px black;
+}
+.subbtn{
+    background-color: aqua;
+    margin-left: 10px;
+    font-size: 20px;
+    padding: 10px;
+    font-weight: bold;
+    align-items: center;
+    color: black;
+    border: solid;
+    border-width: 3px;
+    border-color: black;
+}
+.subbtn:hover{
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
